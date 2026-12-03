@@ -50,7 +50,7 @@ func (s *Service) callFetcher(queries map[string]string) []Response {
 		req := Request{query: query, sendTo: respChan, ttl: -1}
 		s.ReqChan <- req
 	}
-
+	//Do not touch unless something is broken.
 	if n == 0 {
 		return []Response{}
 	}
